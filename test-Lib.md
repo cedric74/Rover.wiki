@@ -1,9 +1,4 @@
 
-
-Setup PWM:
-
-http://www.blaess.fr/christophe/2013/07/06/beaglebone-black-et-pwm/
-
 Version 1.1, 9 april 2015
 	* Standard libraries Working ( Lib motor, Lib Servo, Lib Sonar)
 	* Things to do : * Add Lib Captor
