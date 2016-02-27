@@ -22,8 +22,9 @@ Then copy the .dtbo file to '/lib/firmware'
 
 Load the .dtbo:
 
+`
 echo PRUI > /sys/devices/bone_capemgr.9/slots
-`cat /sys/devices/bone_capemgr.9/slots
+cat /sys/devices/bone_capemgr.9/slots
  0: 54:PF--- 
  1: 55:PF--- 
  2: 56:PF--- 
