@@ -8,6 +8,8 @@ cat /boot/uboot/uEnv.txt
 Link:
 http://www.blaess.fr/christophe/2013/07/06/beaglebone-black-et-pwm/
 
+4 PWM : P8_13, P9_14, P9_21, P9_42
+
 ### PRU 
 
 Link:
