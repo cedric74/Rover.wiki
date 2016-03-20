@@ -3,6 +3,10 @@
 
 cat /boot/uboot/uEnv.txt
 
+### Expanding File System Partition on mSD 
+
+http://elinux.org/Beagleboard:Expanding_File_System_Partition_On_A_microSD
+
 ### PWM
 
 Link:
