@@ -9,13 +9,15 @@ http://elinux.org/Beagleboard:Expanding_File_System_Partition_On_A_microSD
 
 ### Wifi
 
-# WiFi Example
+#WiFi Example
 allow-hotplug wlan0
 #auto wlan0
 iface wlan0 inet static
     wpa-ssid "******"
     wpa-psk  "*******"
     address ********
+***
+
 
 ### PWM
 
@@ -50,3 +52,8 @@ cat /sys/devices/bone_capemgr.9/slots
  6: ff:P-O-L Bone-Black-HDMIN,00A0,Texas Instrument,BB-BONELT-HDMIN
  7: ff:P-O-L Override Board Name,00A0,Override Manuf,am33xx_pwm
  8: ff:P-O-L Override Board Name,00A0,Override Manuf,bone_pwm_P9_14`
+***
+
+***
+
+***
