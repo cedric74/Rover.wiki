@@ -1,7 +1,7 @@
 
 ###  Load at boot time uEnv.txt
 
-cat /boot/uboot/uEnv.txt
+cat /boot/uEnv.txt
 
 ### Expanding File System Partition on mSD 
 
