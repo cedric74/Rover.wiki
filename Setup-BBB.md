@@ -9,15 +9,13 @@ http://elinux.org/Beagleboard:Expanding_File_System_Partition_On_A_microSD
 
 ### Wifi
 
-#WiFi Example
-allow-hotplug wlan0
-#auto wlan0
-iface wlan0 inet static
-    wpa-ssid "******"
-    wpa-psk  "*******"
-    address ********
-***
-
+`#WiFi Example`
+`allow-hotplug wlan0`
+`#auto wlan0`
+`iface wlan0 inet static`
+    `wpa-ssid "******"`
+    `wpa-psk  "*******"`
+    `address ********`
 
 ### PWM
 
